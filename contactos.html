@@ -3,80 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Integrantes del grupo y datos del proyecto StecX, UMSA.">
     <title>StecX | Contactos</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-light">
+<body class="bg-light d-flex flex-column min-vh-100">
 
-    <!-- NAVEGACIÓN (Pega el navbar aquí) -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top py-3" style="background-color: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); z-index: 1000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-stecx.png" alt="StecX Logo" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
-    <div class="container">
-        <a class="navbar-brand" href="index.html">
-            <img src="images/logo-stecx.png" alt="StecX Logo" height="50">
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto fw-semibold">
-                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-                <li class="nav-item"><a class="nav-link" href="marco-teorico.html">Marco Teórico</a></li>
-                <li class="nav-item"><a class="nav-link" href="#">Análisis Estructurado</a></li>
-                <li class="nav-item"><a class="nav-link" href="#">Orientado a Objetos</a></li>
-                <li class="nav-item"><a class="nav-link" href="#">Vídeos</a></li>
-                <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Marco Teórico
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown1" style="width: 250px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-book me-2"></i>Fundamentos</h6></li>
+                            <li><a class="dropdown-item py-2" href="marco-teorico.html">Ver Documento Completo</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Análisis Estructurado
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown2" style="width: 290px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-diagram-3 me-2"></i>Modelado de Procesos</h6></li>
+                            <li><a class="dropdown-item py-2" href="modelo-ambiental.html"><i class="bi bi-gear me-2"></i>Modelo Ambiental</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-comportamiento.html"><i class="bi bi-arrow-repeat me-2"></i>Modelo de Comportamiento</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-relacional.html"><i class="bi bi-database me-2"></i>Modelo Relacional (BD)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="analisis-estructurado.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Orientado a Objetos
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown3" style="width: 280px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-boxes me-2"></i>UML y Clases</h6></li>
+                            <li><a class="dropdown-item py-2" href="diagrama-clases.html"><i class="bi bi-puzzle me-2"></i>Diagrama de Clases</a></li>
+                            <li><a class="dropdown-item py-2" href="casos-uso.html"><i class="bi bi-person-badge me-2"></i>Casos de Uso</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="orientado-objetos.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item mx-2"><a class="nav-link" href="videos.html">Videos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-primary px-3 rounded-pill" href="contactos.html">Contactos</a></li>
                 </ul>
             </div>
         </div>
     </nav>
-    <!-- ... -->
 
-    <section class="py-5">
+    <header class="page-hero">
         <div class="container">
-            <h2 class="display-5 fw-bold text-center mb-5" style="color: #0d2159;">Integrantes del Grupo</h2>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Contactos</li>
+                </ol>
+            </nav>
+            <h1 class="display-5 mb-2">Integrantes del Grupo</h1>
+            <p class="lead mb-0">
+                Equipo de trabajo del proyecto de Análisis y Diseño de Sistemas I.
+            </p>
+        </div>
+    </header>
+
+    <main class="py-5 flex-grow-1">
+        <div class="container">
+
             <div class="row justify-content-center text-center g-4">
-                
-                <!-- Integrante 1 -->
+
                 <div class="col-md-6 col-lg-3">
-                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
-                        <h5 class="fw-bold mb-2 text-dark">Joel Jesus<br>Machicado Colque</h5>
-                        <p class="text-muted mb-0">Desarrollador / Analista</p>
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="icon-circle mx-auto mb-3"><i class="bi bi-person"></i></div>
+                        <h2 class="h6 fw-bold mb-2 text-dark">Joel Jesús<br>Machicado Colque</h2>
+                        <p class="text-muted small mb-0">Desarrollador / Analista</p>
                     </div>
                 </div>
-                
-                <!-- Integrante 2 -->
+
                 <div class="col-md-6 col-lg-3">
-                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
-                        <h5 class="fw-bold mb-2 text-dark">Alvaron Cristian<br>Melean Humerez</h5>
-                        <p class="text-muted mb-0">Desarrollador / Analista</p>
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="icon-circle mx-auto mb-3"><i class="bi bi-person"></i></div>
+                        <h2 class="h6 fw-bold mb-2 text-dark">Alvaro Cristian<br>Melean Humerez</h2>
+                        <p class="text-muted small mb-0">Desarrollador / Analista</p>
                     </div>
                 </div>
-                
-                <!-- Integrante 3 -->
+
                 <div class="col-md-6 col-lg-3">
-                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
-                        <h5 class="fw-bold mb-2 text-dark">Ivan<br>Torrez Mayta</h5>
-                        <p class="text-muted mb-0">Desarrollador / Analista</p>
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="icon-circle mx-auto mb-3"><i class="bi bi-person"></i></div>
+                        <h2 class="h6 fw-bold mb-2 text-dark">Ivan<br>Torrez Mayta</h2>
+                        <p class="text-muted small mb-0">Desarrollador / Analista</p>
                     </div>
                 </div>
-                
-                <!-- Integrante 4 -->
+
                 <div class="col-md-6 col-lg-3">
-                    <div class="p-4 border rounded shadow-sm h-100 bg-white">
-                        <h5 class="fw-bold mb-2 text-dark">Jhoselin Katerin<br>Suxo Arcaya</h5>
-                        <p class="text-muted mb-0">Desarrollador / Analista</p>
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="icon-circle mx-auto mb-3"><i class="bi bi-person"></i></div>
+                        <h2 class="h6 fw-bold mb-2 text-dark">Jhoselin Katerin<br>Suxo Arcaya</h2>
+                        <p class="text-muted small mb-0">Desarrollador / Analista</p>
                     </div>
                 </div>
 
             </div>
-        </div>
-    </section>
 
-    <!-- PIE DE PÁGINA -->
-    <footer class="text-center py-4 text-white" style="background-color: #0d2159;">
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="content-card p-4 p-lg-5">
+                        <h2 class="h5 fw-bold mb-3" style="color: #0d2159;">Datos del proyecto</h2>
+                        <ul class="list-unstyled mb-0 lh-lg text-dark">
+                            <li><i class="bi bi-mortarboard text-primary me-2"></i><strong>Universidad:</strong> Universidad Mayor de San Andrés (UMSA)</li>
+                            <li><i class="bi bi-journal-bookmark text-primary me-2"></i><strong>Materia:</strong> Análisis y Diseño de Sistemas I (INF-162)</li>
+                            <li><i class="bi bi-building text-primary me-2"></i><strong>Empresa:</strong> StecX — Soluciones que conectan</li>
+                            <li><i class="bi bi-github text-primary me-2"></i><strong>Repositorio:</strong>
+                                <a href="https://github.com/jjmc-dev/stecx-sistema-gestion" target="_blank" rel="noopener">github.com/jjmc-dev/stecx-sistema-gestion</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 text-white mt-auto" style="background-color: #0d2159;">
         <div class="container">
             <p class="mb-0">Copyright © 2026 StecX. Todos los derechos reservados.</p>
         </div>

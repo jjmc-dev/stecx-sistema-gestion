@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casos de uso del sistema StecX: actores, funcionalidades y relaciones de inclusión y extensión.">
+    <title>StecX | Casos de Uso</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top py-3" style="background-color: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); z-index: 1000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-stecx.png" alt="StecX Logo" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Marco Teórico
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown1" style="width: 250px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-book me-2"></i>Fundamentos</h6></li>
+                            <li><a class="dropdown-item py-2" href="marco-teorico.html">Ver Documento Completo</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Análisis Estructurado
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown2" style="width: 290px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-diagram-3 me-2"></i>Modelado de Procesos</h6></li>
+                            <li><a class="dropdown-item py-2" href="modelo-ambiental.html"><i class="bi bi-gear me-2"></i>Modelo Ambiental</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-comportamiento.html"><i class="bi bi-arrow-repeat me-2"></i>Modelo de Comportamiento</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-relacional.html"><i class="bi bi-database me-2"></i>Modelo Relacional (BD)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="analisis-estructurado.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Orientado a Objetos
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown3" style="width: 280px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-boxes me-2"></i>UML y Clases</h6></li>
+                            <li><a class="dropdown-item py-2" href="diagrama-clases.html"><i class="bi bi-puzzle me-2"></i>Diagrama de Clases</a></li>
+                            <li><a class="dropdown-item py-2" href="casos-uso.html"><i class="bi bi-person-badge me-2"></i>Casos de Uso</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="orientado-objetos.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item mx-2"><a class="nav-link" href="videos.html">Videos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-outline-primary px-3 rounded-pill" href="contactos.html">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="orientado-objetos.html">Orientado a Objetos</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Casos de Uso</li>
+                </ol>
+            </nav>
+            <h1 class="display-5 mb-2">Casos de Uso</h1>
+            <p class="lead mb-0">
+                Actores y funcionalidades del sistema StecX, organizados por tipo de usuario
+                y con sus relaciones de inclusión y extensión.
+            </p>
+        </div>
+    </header>
+
+    <main class="py-5 flex-grow-1">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-11">
+
+                    <div class="content-card p-4 p-lg-5 mb-5">
+                        <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Descripción general</h2>
+                        <p class="text-justify lh-lg text-dark mb-0">
+                            Los casos de uso describen qué debe hacer el sistema desde el punto de vista
+                            de sus usuarios. En StecX participan cuatro actores: el <strong>cliente o
+                            municipio</strong>, el <strong>técnico</strong>, el <strong>administrador</strong>
+                            y el <strong>proveedor</strong>. Cada caso de uso representa una funcionalidad
+                            completa que aporta valor a uno de ellos y que será la base para las pruebas
+                            y para el diseño de las interfaces del sistema.
+                        </p>
+                    </div>
+
+                    <h2 class="h4 fw-bold mb-4" style="color: #0d2159;">Actores del sistema</h2>
+                    <div class="row g-4 mb-5">
+
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card h-100 border-0 shadow-sm actor-card p-4 text-center">
+                                <i class="bi bi-people text-primary mb-2" style="font-size: 2rem;"></i>
+                                <h3 class="h6 fw-bold text-dark">Cliente / Municipio</h3>
+                                <p class="text-muted small mb-0">
+                                    Entrega equipos, recibe el servicio y firma el acta de conformidad.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card h-100 border-0 shadow-sm actor-card p-4 text-center">
+                                <i class="bi bi-wrench-adjustable text-primary mb-2" style="font-size: 2rem;"></i>
+                                <h3 class="h6 fw-bold text-dark">Técnico</h3>
+                                <p class="text-muted small mb-0">
+                                    Diagnostica, repara y registra el uso de repuestos en cada equipo.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card h-100 border-0 shadow-sm actor-card p-4 text-center">
+                                <i class="bi bi-person-gear text-primary mb-2" style="font-size: 2rem;"></i>
+                                <h3 class="h6 fw-bold text-dark">Administrador</h3>
+                                <p class="text-muted small mb-0">
+                                    Controla inventario, compras, transferencias, actas y reportes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card h-100 border-0 shadow-sm actor-card p-4 text-center">
+                                <i class="bi bi-truck text-primary mb-2" style="font-size: 2rem;"></i>
+                                <h3 class="h6 fw-bold text-dark">Proveedor</h3>
+                                <p class="text-muted small mb-0">
+                                    Recibe órdenes de compra y entrega los repuestos solicitados.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Listado de casos de uso</h2>
+                    <div class="table-responsive content-card p-3 mb-5">
+                        <table class="table table-hover table-academica align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Código</th>
+                                    <th scope="col">Caso de uso</th>
+                                    <th scope="col">Actor principal</th>
+                                    <th scope="col">Descripción</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="uc-code">UC-01</span></td>
+                                    <td><strong>Registrar equipo y cliente</strong></td>
+                                    <td>Cliente</td>
+                                    <td>Registra los datos del municipio, del equipo y genera la orden de servicio.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-02</span></td>
+                                    <td><strong>Diagnosticar equipo</strong></td>
+                                    <td>Técnico</td>
+                                    <td>Evalúa la falla, registra el diagnóstico y estima el tiempo de reparación.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-03</span></td>
+                                    <td><strong>Consultar disponibilidad de repuesto</strong></td>
+                                    <td>Técnico</td>
+                                    <td>Verifica el stock y la ubicación del repuesto antes de iniciar la reparación.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-04</span></td>
+                                    <td><strong>Registrar reparación</strong></td>
+                                    <td>Técnico</td>
+                                    <td>Registra los repuestos utilizados, el costo del servicio y el nuevo estado.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-05</span></td>
+                                    <td><strong>Gestionar inventario y transferencias</strong></td>
+                                    <td>Administrador</td>
+                                    <td>Controla el stock por ubicación y registra traslados entre tiendas y domicilios.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-06</span></td>
+                                    <td><strong>Registrar compra de repuestos</strong></td>
+                                    <td>Administrador</td>
+                                    <td>Registra la compra con o sin factura, su costo real y actualiza el stock.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-07</span></td>
+                                    <td><strong>Generar acta de conformidad</strong></td>
+                                    <td>Administrador</td>
+                                    <td>Emite el acta con fallas, soluciones y firma del municipio al entregar el equipo.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-08</span></td>
+                                    <td><strong>Generar reportes</strong></td>
+                                    <td>Administrador</td>
+                                    <td>Consulta reportes de inventario, reparaciones, compras y rentabilidad.</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-09</span></td>
+                                    <td><strong>Entregar equipo al cliente</strong></td>
+                                    <td>Cliente</td>
+                                    <td>Recibe el equipo reparado y firma el acta de conformidad.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Relaciones entre casos de uso</h2>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-repeat text-primary me-2"></i>Inclusión «include»</h3>
+                                <p class="text-muted small mb-0">
+                                    <strong>Registrar reparación</strong> incluye <em>descontar stock del repuesto</em>
+                                    y <em>calcular rentabilidad</em>. <strong>Registrar compra</strong> incluye
+                                    <em>actualizar inventario por ubicación</em>.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-up-right-circle text-primary me-2"></i>Extensión «extend»</h3>
+                                <p class="text-muted small mb-0">
+                                    <strong>Generar acta de conformidad</strong> extiende a
+                                    <strong>entregar equipo al cliente</strong> cuando la reparación ya
+                                    fue finalizada y el equipo está listo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2 mt-4">
+                        <a href="diagrama-clases.html" class="btn btn-outline-secondary rounded-pill">
+                            <i class="bi bi-arrow-left me-1"></i> Diagrama de Clases
+                        </a>
+                        <a href="videos.html" class="btn btn-primary rounded-pill" style="background-color: #0d2159; border: none;">
+                            Ver videos del proyecto <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 text-white mt-auto" style="background-color: #0d2159;">
+        <div class="container">
+            <p class="mb-0">Copyright © 2026 StecX. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modelo ambiental del sistema StecX: entidades externas y flujos de información principales.">
+    <title>StecX | Modelo Ambiental</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top py-3" style="background-color: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); z-index: 1000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-stecx.png" alt="StecX Logo" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Marco Teórico
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown1" style="width: 250px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-book me-2"></i>Fundamentos</h6></li>
+                            <li><a class="dropdown-item py-2" href="marco-teorico.html">Ver Documento Completo</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Análisis Estructurado
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown2" style="width: 290px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-diagram-3 me-2"></i>Modelado de Procesos</h6></li>
+                            <li><a class="dropdown-item py-2" href="modelo-ambiental.html"><i class="bi bi-gear me-2"></i>Modelo Ambiental</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-comportamiento.html"><i class="bi bi-arrow-repeat me-2"></i>Modelo de Comportamiento</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-relacional.html"><i class="bi bi-database me-2"></i>Modelo Relacional (BD)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="analisis-estructurado.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Orientado a Objetos
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown3" style="width: 280px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-boxes me-2"></i>UML y Clases</h6></li>
+                            <li><a class="dropdown-item py-2" href="diagrama-clases.html"><i class="bi bi-puzzle me-2"></i>Diagrama de Clases</a></li>
+                            <li><a class="dropdown-item py-2" href="casos-uso.html"><i class="bi bi-person-badge me-2"></i>Casos de Uso</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="orientado-objetos.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item mx-2"><a class="nav-link" href="videos.html">Videos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-outline-primary px-3 rounded-pill" href="contactos.html">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="analisis-estructurado.html">Análisis Estructurado</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Modelo Ambiental</li>
+                </ol>
+            </nav>
+            <h1 class="display-5 mb-2">Modelo Ambiental</h1>
+            <p class="lead mb-0">
+                Representación del sistema como una “caja negra”: entidades externas y flujos
+                de información que entran y salen del sistema StecX.
+            </p>
+        </div>
+    </header>
+
+    <main class="py-5 flex-grow-1">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+
+                    <div class="content-card p-4 p-lg-5 mb-4">
+                        <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Descripción del diagrama</h2>
+                        <p class="text-justify lh-lg text-dark mb-0">
+                            El modelo ambiental muestra al <strong>Sistema de Gestión de Reparaciones e
+                            Inventario StecX</strong> como un único proceso central. A su alrededor se
+                            ubican las entidades externas que interactúan con él: el cliente (municipio),
+                            el administrador, el técnico y el proveedor. Cada flecha representa un flujo
+                            de información o de documentación, como la orden de servicio, el acta de
+                            conformidad, la solicitud de repuestos o las alertas de stock mínimo.
+                        </p>
+                    </div>
+
+                    <div class="card diagram-card shadow-sm border-0 p-4 text-center">
+                        <a href="images/modelo-ambiental.jpg" target="_blank" rel="noopener">
+                            <img src="images/modelo-ambiental.jpg" class="img-fluid rounded img-diagrama" alt="Diagrama del modelo ambiental del sistema StecX con las entidades Cliente, Administrador, Técnico y Proveedor">
+                        </a>
+                        <p class="text-muted mt-3 mb-1"><em>Diagrama de contexto general del sistema StecX.</em></p>
+                        <p class="zoom-hint mb-0"><i class="bi bi-zoom-in me-1"></i>Haz clic en la imagen para verla en tamaño completo.</p>
+                    </div>
+
+                    <h2 class="h4 fw-bold mt-5 mb-4" style="color: #0d2159;">Entidades externas</h2>
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-people text-primary me-2"></i>Cliente / Municipio</h3>
+                                <p class="text-muted small mb-0">
+                                    Entrega la orden de servicio y los datos del equipo, firma el acta de
+                                    conformidad y recibe el comprobante o recibo de la reparación.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-person-gear text-primary me-2"></i>Administrador</h3>
+                                <p class="text-muted small mb-0">
+                                    Registra convenios y compras, autoriza transferencias de repuestos,
+                                    da conformidad a las reparaciones y recibe reportes financieros y
+                                    alertas de stock mínimo.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-wrench-adjustable text-primary me-2"></i>Técnico</h3>
+                                <p class="text-muted small mb-0">
+                                    Registra el equipo recibido, emite el diagnóstico y el estado de la
+                                    reparación, solicita repuestos y consulta su disponibilidad.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm info-card p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-truck text-primary me-2"></i>Proveedor</h3>
+                                <p class="text-muted small mb-0">
+                                    Recibe órdenes de compra, confirma los pedidos y entrega el
+                                    comprobante interno de los repuestos adquiridos.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2 mt-4">
+                        <a href="analisis-estructurado.html" class="btn btn-outline-secondary rounded-pill">
+                            <i class="bi bi-arrow-left me-1"></i> Volver al análisis
+                        </a>
+                        <a href="modelo-comportamiento.html" class="btn btn-primary rounded-pill" style="background-color: #0d2159; border: none;">
+                            Siguiente: Modelo de Comportamiento <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 text-white mt-auto" style="background-color: #0d2159;">
+        <div class="container">
+            <p class="mb-0">Copyright © 2026 StecX. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

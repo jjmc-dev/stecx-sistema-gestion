@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modelo de comportamiento del sistema StecX: diagrama de flujo de datos (DFD nivel 1), procesos y almacenes de información.">
+    <title>StecX | Modelo de Comportamiento (DFD Nivel 1)</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top py-3" style="background-color: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); z-index: 1000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-stecx.png" alt="StecX Logo" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Marco Teórico
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown1" style="width: 250px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-book me-2"></i>Fundamentos</h6></li>
+                            <li><a class="dropdown-item py-2" href="marco-teorico.html">Ver Documento Completo</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Análisis Estructurado
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown2" style="width: 290px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-diagram-3 me-2"></i>Modelado de Procesos</h6></li>
+                            <li><a class="dropdown-item py-2" href="modelo-ambiental.html"><i class="bi bi-gear me-2"></i>Modelo Ambiental</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-comportamiento.html"><i class="bi bi-arrow-repeat me-2"></i>Modelo de Comportamiento</a></li>
+                            <li><a class="dropdown-item py-2" href="modelo-relacional.html"><i class="bi bi-database me-2"></i>Modelo Relacional (BD)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="analisis-estructurado.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Orientado a Objetos
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 p-3" aria-labelledby="navbarDropdown3" style="width: 280px;">
+                            <li><h6 class="dropdown-header text-primary"><i class="bi bi-boxes me-2"></i>UML y Clases</h6></li>
+                            <li><a class="dropdown-item py-2" href="diagrama-clases.html"><i class="bi bi-puzzle me-2"></i>Diagrama de Clases</a></li>
+                            <li><a class="dropdown-item py-2" href="casos-uso.html"><i class="bi bi-person-badge me-2"></i>Casos de Uso</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 small text-muted" href="orientado-objetos.html">Ver resumen de la sección</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item mx-2"><a class="nav-link" href="videos.html">Videos</a></li>
+                    <li class="nav-item ms-2"><a class="btn btn-outline-primary px-3 rounded-pill" href="contactos.html">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="analisis-estructurado.html">Análisis Estructurado</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Modelo de Comportamiento</li>
+                </ol>
+            </nav>
+            <h1 class="display-5 mb-2">Modelo de Comportamiento</h1>
+            <p class="lead mb-0">
+                Diagrama de flujo de datos (DFD nivel 1): procesos internos, actores y almacenes
+                de información del sistema StecX.
+            </p>
+        </div>
+    </header>
+
+    <main class="py-5 flex-grow-1">
+        <div class="container">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+
+                    <div class="content-card p-4 p-lg-5 mb-4">
+                        <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Descripción del diagrama</h2>
+                        <p class="text-justify lh-lg text-dark mb-0">
+                            El DFD de nivel 1 descompone el sistema en seis procesos principales que
+                            van desde la recepción del equipo hasta la entrega con acta de conformidad.
+                            El diagrama también muestra los almacenes de datos donde se guarda la
+                            información y los flujos que conectan a los actores externos con cada
+                            proceso. Esta vista permite entender <strong>cómo circula la información</strong>
+                            dentro de StecX y dónde se generan los registros que alimentan al inventario
+                            y a las reparaciones.
+                        </p>
+                    </div>
+
+                    <div class="card diagram-card shadow-sm border-0 p-4 text-center">
+                        <a href="images/modelo-comportamiento-d1.jpg" target="_blank" rel="noopener">
+                            <img src="images/modelo-comportamiento-d1.jpg" class="img-fluid rounded img-diagrama" alt="Diagrama de flujo de datos nivel 1 del sistema StecX">
+                        </a>
+                        <p class="text-muted mt-3 mb-1"><em>DFD nivel 1: procesos, flujos y almacenes de datos del sistema.</em></p>
+                        <p class="zoom-hint mb-0"><i class="bi bi-zoom-in me-1"></i>Haz clic en la imagen para verla en tamaño completo.</p>
+                    </div>
+
+                    <h2 class="h4 fw-bold mt-5 mb-4" style="color: #0d2159;">Procesos del sistema</h2>
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">1</span>Recepción y registro</h3>
+                                <p class="text-muted small mb-0">
+                                    Se registra el equipo recibido, el municipio y el área solicitante.
+                                    Se genera la orden de servicio y el comprobante para el cliente.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">2</span>Diagnóstico y estado</h3>
+                                <p class="text-muted small mb-0">
+                                    El técnico evalúa el equipo, registra el diagnóstico, el tiempo
+                                    estimado y el estado de la reparación.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">3</span>Inventario y traslados</h3>
+                                <p class="text-muted small mb-0">
+                                    Se controla la cantidad de repuestos por ubicación (tiendas y
+                                    domicilios) y se registran las transferencias entre ellas.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">4</span>Compras</h3>
+                                <p class="text-muted small mb-0">
+                                    Se registran las compras a proveedores, con o sin factura, y se
+                                    actualiza el stock y el costo real de los repuestos.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">5</span>Reparación y stock</h3>
+                                <p class="text-muted small mb-0">
+                                    Se descuenta el stock de los repuestos utilizados y se calcula el
+                                    costo y la rentabilidad de cada reparación.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm p-4">
+                                <h3 class="h6 fw-bold text-dark mb-2"><span class="uc-code me-2">6</span>Acta y entrega</h3>
+                                <p class="text-muted small mb-0">
+                                    Se genera el acta de conformidad, se registra la firma del cliente
+                                    y se cierra la orden con la entrega del equipo.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <h2 class="h4 fw-bold mt-5 mb-3" style="color: #0d2159;">Almacenes de datos</h2>
+                    <div class="content-card p-4">
+                        <ul class="mb-0 lh-lg text-dark">
+                            <li><strong>equipos_municipios:</strong> equipos registrados, municipio, área y código único.</li>
+                            <li><strong>reparaciones_actas:</strong> órdenes de servicio, diagnósticos, estados y actas.</li>
+                            <li><strong>inventario_ubicaciones:</strong> stock de repuestos por ubicación y alertas de mínimo.</li>
+                            <li><strong>compras_facturacion:</strong> compras a proveedores, facturas y comprobantes internos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2 mt-4">
+                        <a href="modelo-ambiental.html" class="btn btn-outline-secondary rounded-pill">
+                            <i class="bi bi-arrow-left me-1"></i> Modelo Ambiental
+                        </a>
+                        <a href="modelo-relacional.html" class="btn btn-primary rounded-pill" style="background-color: #0d2159; border: none;">
+                            Siguiente: Modelo Relacional <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 text-white mt-auto" style="background-color: #0d2159;">
+        <div class="container">
+            <p class="mb-0">Copyright © 2026 StecX. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
