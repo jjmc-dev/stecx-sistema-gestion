@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Casos de uso del sistema StecX: actores, funcionalidades y relaciones de inclusión y extensión.">
+    <meta name="description" content="Casos de uso del sistema StecX: actores, diagrama UML, fichas con precondiciones, postcondiciones, flujo principal, alternativas y relaciones de inclusión y extensión.">
     <title>StecX | Casos de Uso</title>
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -80,8 +80,8 @@
             </nav>
             <h1 class="display-5 mb-2">Casos de Uso</h1>
             <p class="lead mb-0">
-                Actores y funcionalidades del sistema StecX, organizados por tipo de usuario
-                y con sus relaciones de inclusión y extensión.
+                Actores, diagrama UML y fichas detalladas con precondiciones, postcondiciones,
+                flujo principal, alternativas y relaciones de inclusión y extensión.
             </p>
         </div>
     </header>
@@ -98,9 +98,11 @@
                             Los casos de uso describen qué debe hacer el sistema desde el punto de vista
                             de sus usuarios. En StecX participan cuatro actores: el <strong>cliente o
                             municipio</strong>, el <strong>técnico</strong>, el <strong>administrador</strong>
-                            y el <strong>proveedor</strong>. Cada caso de uso representa una funcionalidad
-                            completa que aporta valor a uno de ellos y que será la base para las pruebas
-                            y para el diseño de las interfaces del sistema.
+                            y el <strong>proveedor</strong>. Cada caso de uso se documenta con una ficha
+                            que indica sus actores, su descripción, sus precondiciones y postcondiciones,
+                            el flujo principal, las alternativas y las relaciones con otros casos de uso.
+                            Esta información será la base para las pruebas y para el diseño de las
+                            interfaces del sistema.
                         </p>
                     </div>
 
@@ -149,6 +151,27 @@
 
                     </div>
 
+                    <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Diagrama de casos de uso</h2>
+                    <div class="card diagram-card shadow-sm border-0 p-4 text-center mb-5">
+                        <a href="images/casos-uso-stecx.png" target="_blank" rel="noopener">
+                            <img src="images/casos-uso-stecx.png" class="img-fluid rounded img-diagrama" alt="Diagrama UML de casos de uso del sistema StecX con los actores Cliente, Técnico, Administrador y Proveedor, y las relaciones include y extend">
+                        </a>
+                        <p class="text-muted mt-3 mb-1"><em>Diagrama UML de casos de uso del sistema StecX.</em></p>
+                        <p class="zoom-hint mb-0"><i class="bi bi-zoom-in me-1"></i>Haz clic en la imagen para verla en tamaño completo.</p>
+                    </div>
+
+                    <div class="content-card p-4 mb-5">
+                        <h3 class="h6 fw-bold mb-3" style="color: #0d2159;">Cómo leer el diagrama</h3>
+                        <ul class="mb-0 text-muted small lh-lg">
+                            <li><strong>Actores:</strong> se representan con figuras humanas y son los roles que interactúan con el sistema (cliente, técnico, administrador y proveedor).</li>
+                            <li><strong>Casos de uso:</strong> se representan con elipses y describen una funcionalidad completa del sistema.</li>
+                            <li><strong>Asociaciones:</strong> son las líneas continuas que unen a un actor con los casos de uso en los que participa.</li>
+                            <li><strong><code>&laquo;include&raquo;</code>:</strong> relación obligatoria; el caso de uso base siempre ejecuta el comportamiento incluido.</li>
+                            <li><strong><code>&laquo;extend&raquo;</code>:</strong> relación opcional; el caso de uso que extiende agrega un comportamiento que no siempre se ejecuta.</li>
+                            <li><strong>Lectura del diagrama:</strong> para no saturarlo, se muestran las asociaciones principales; el técnico también interviene en UC-01 y UC-09 como responsable del registro y de la entrega.</li>
+                        </ul>
+                    </div>
+
                     <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Listado de casos de uso</h2>
                     <div class="table-responsive content-card p-3 mb-5">
                         <table class="table table-hover table-academica align-middle mb-0">
@@ -158,86 +181,350 @@
                                     <th scope="col">Caso de uso</th>
                                     <th scope="col">Actor principal</th>
                                     <th scope="col">Descripción</th>
+                                    <th scope="col">Relación</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 <tr>
                                     <td><span class="uc-code">UC-01</span></td>
                                     <td><strong>Registrar equipo y cliente</strong></td>
-                                    <td>Cliente</td>
-                                    <td>Registra los datos del municipio, del equipo y genera la orden de servicio.</td>
+                                    <td>Técnico (Cliente)</td>
+                                    <td>Registra los datos del municipio, del equipo y genera la orden de servicio con código único.</td>
+                                    <td>Base</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-02</span></td>
                                     <td><strong>Diagnosticar equipo</strong></td>
                                     <td>Técnico</td>
                                     <td>Evalúa la falla, registra el diagnóstico y estima el tiempo de reparación.</td>
+                                    <td>Base</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-03</span></td>
                                     <td><strong>Consultar disponibilidad de repuesto</strong></td>
                                     <td>Técnico</td>
                                     <td>Verifica el stock y la ubicación del repuesto antes de iniciar la reparación.</td>
+                                    <td>Base</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-04</span></td>
                                     <td><strong>Registrar reparación</strong></td>
                                     <td>Técnico</td>
-                                    <td>Registra los repuestos utilizados, el costo del servicio y el nuevo estado.</td>
+                                    <td>Registra los repuestos utilizados, el costo del servicio y el nuevo estado del equipo.</td>
+                                    <td><code>&laquo;include&raquo;</code> UC-10</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-05</span></td>
                                     <td><strong>Gestionar inventario y transferencias</strong></td>
                                     <td>Administrador</td>
                                     <td>Controla el stock por ubicación y registra traslados entre tiendas y domicilios.</td>
+                                    <td>Base</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-06</span></td>
                                     <td><strong>Registrar compra de repuestos</strong></td>
-                                    <td>Administrador</td>
+                                    <td>Administrador (Proveedor)</td>
                                     <td>Registra la compra con o sin factura, su costo real y actualiza el stock.</td>
+                                    <td><code>&laquo;include&raquo;</code> UC-11</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-07</span></td>
                                     <td><strong>Generar acta de conformidad</strong></td>
                                     <td>Administrador</td>
                                     <td>Emite el acta con fallas, soluciones y firma del municipio al entregar el equipo.</td>
+                                    <td><code>&laquo;extend&raquo;</code> de UC-09</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-08</span></td>
                                     <td><strong>Generar reportes</strong></td>
                                     <td>Administrador</td>
                                     <td>Consulta reportes de inventario, reparaciones, compras y rentabilidad.</td>
+                                    <td>Base</td>
                                 </tr>
                                 <tr>
                                     <td><span class="uc-code">UC-09</span></td>
                                     <td><strong>Entregar equipo al cliente</strong></td>
-                                    <td>Cliente</td>
-                                    <td>Recibe el equipo reparado y firma el acta de conformidad.</td>
+                                    <td>Técnico (Cliente)</td>
+                                    <td>Entrega el equipo reparado, registra la conformidad y cierra la orden de servicio.</td>
+                                    <td>Extendido por UC-07</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-10</span></td>
+                                    <td><strong>Descontar stock del repuesto</strong></td>
+                                    <td>— (incluido)</td>
+                                    <td>Descuenta la cantidad utilizada y actualiza el stock del repuesto.</td>
+                                    <td><code>&laquo;include&raquo;</code> de UC-04</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="uc-code">UC-11</span></td>
+                                    <td><strong>Actualizar stock por ubicación</strong></td>
+                                    <td>— (incluido)</td>
+                                    <td>Suma la cantidad comprada a la ubicación destino y actualiza el costo real.</td>
+                                    <td><code>&laquo;include&raquo;</code> de UC-06</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Relaciones entre casos de uso</h2>
+                    <h2 class="h4 fw-bold mb-3" style="color: #0d2159;">Fichas de caso de uso</h2>
+                    <p class="text-muted mb-4">
+                        Las siguientes fichas siguen la estructura formal vista en clase: actores,
+                        descripción, precondición, postcondición, flujo principal, alternativas y relaciones.
+                    </p>
+
+                    <!-- FICHA UC-01 -->
+                    <article class="content-card uc-sheet mb-4" id="uc-01">
+                        <div class="uc-sheet-header">
+                            <span class="uc-code">UC-01</span>
+                            <h3 class="h5 fw-bold mb-0">Registrar equipo y cliente</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-sm align-middle mb-0 uc-sheet-table">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Actores</th>
+                                        <td><strong>Técnico</strong> (principal) y <strong>Cliente / Municipio</strong> (secundario).</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Descripción</th>
+                                        <td>Permite registrar al cliente o municipio y los datos del equipo que ingresa al taller, generando una orden de servicio y un código único de equipo.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Precondición</th>
+                                        <td>El cliente entrega el equipo y presenta sus datos. El técnico ha iniciado sesión en el sistema.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Postcondición</th>
+                                        <td>El cliente y el equipo quedan registrados. Se genera la orden de servicio y el código único. El equipo queda en estado <strong>Recibido</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujo principal</th>
+                                        <td>
+                                            <ol class="mb-0 ps-3">
+                                                <li>El técnico selecciona la opción <em>Registrar equipo</em>.</li>
+                                                <li>Ingresa o busca los datos del cliente/municipio: nombre, entidad, teléfono y correo.</li>
+                                                <li>Ingresa los datos del equipo: tipo, marca, modelo, área y accesorios.</li>
+                                                <li>El sistema valida los datos y genera el código único del equipo.</li>
+                                                <li>El sistema crea la orden de servicio y muestra el comprobante.</li>
+                                                <li>El técnico entrega el comprobante al cliente.</li>
+                                            </ol>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujos alternativos</th>
+                                        <td>
+                                            <ul class="mb-0 ps-3">
+                                                <li><strong>El cliente ya existe:</strong> el sistema recupera sus datos y solo registra el nuevo equipo.</li>
+                                                <li><strong>Faltan datos obligatorios:</strong> el sistema muestra un mensaje y solicita completarlos.</li>
+                                                <li><strong>El equipo ya está registrado:</strong> el sistema muestra su historial y evita duplicar el código único.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Relaciones</th>
+                                        <td>Caso de uso base, sin relaciones de inclusión ni extensión.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+
+                    <!-- FICHA UC-04 -->
+                    <article class="content-card uc-sheet mb-4" id="uc-04">
+                        <div class="uc-sheet-header">
+                            <span class="uc-code">UC-04</span>
+                            <h3 class="h5 fw-bold mb-0">Registrar reparación</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-sm align-middle mb-0 uc-sheet-table">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Actores</th>
+                                        <td><strong>Técnico</strong> (principal) y <strong>Administrador</strong> (secundario, para autorizaciones).</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Descripción</th>
+                                        <td>Registra el diagnóstico, los repuestos utilizados, el costo del servicio y el estado final de la reparación del equipo.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Precondición</th>
+                                        <td>El equipo está registrado y tiene una orden de servicio activa. El técnico ha realizado el diagnóstico.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Postcondición</th>
+                                        <td>La reparación queda registrada con su costo. El stock de repuestos se actualiza. El equipo queda en estado <strong>Reparado</strong> o <strong>En reparación</strong>.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujo principal</th>
+                                        <td>
+                                            <ol class="mb-0 ps-3">
+                                                <li>El técnico abre la orden de servicio del equipo.</li>
+                                                <li>Registra el diagnóstico y la solución aplicada.</li>
+                                                <li>Selecciona los repuestos utilizados y las cantidades.</li>
+                                                <li>El sistema verifica la disponibilidad y descuenta el stock (incluye UC-10).</li>
+                                                <li>El técnico registra el costo de mano de obra y las observaciones.</li>
+                                                <li>El sistema calcula el costo total y cambia el estado a <strong>Reparado</strong>.</li>
+                                                <li>El técnico guarda la reparación.</li>
+                                            </ol>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujos alternativos</th>
+                                        <td>
+                                            <ul class="mb-0 ps-3">
+                                                <li><strong>No hay stock suficiente:</strong> el sistema muestra una alerta y permite solicitar una transferencia o una compra.</li>
+                                                <li><strong>El repuesto no está registrado:</strong> el administrador debe registrarlo antes de continuar.</li>
+                                                <li><strong>La reparación no requiere repuestos:</strong> se registra únicamente la mano de obra.</li>
+                                                <li><strong>Se cancela la reparación:</strong> el sistema libera los repuestos reservados y cambia el estado a <strong>Cancelado</strong>.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Relaciones</th>
+                                        <td><code>&laquo;include&raquo;</code> <strong>UC-10 Descontar stock del repuesto</strong>: siempre que se utilicen repuestos, el descuento de stock forma parte de la reparación.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+
+                    <!-- FICHA UC-06 -->
+                    <article class="content-card uc-sheet mb-4" id="uc-06">
+                        <div class="uc-sheet-header">
+                            <span class="uc-code">UC-06</span>
+                            <h3 class="h5 fw-bold mb-0">Registrar compra de repuestos</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-sm align-middle mb-0 uc-sheet-table">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Actores</th>
+                                        <td><strong>Administrador</strong> (principal) y <strong>Proveedor</strong> (secundario).</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Descripción</th>
+                                        <td>Registra la compra de repuestos a un proveedor, con o sin factura, actualizando el stock y el costo real de los repuestos.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Precondición</th>
+                                        <td>El proveedor y los repuestos están registrados. El administrador ha iniciado sesión en el sistema.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Postcondición</th>
+                                        <td>La compra queda registrada con su detalle. El stock y el costo real de los repuestos se actualizan. Se genera el comprobante interno cuando no hay factura.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujo principal</th>
+                                        <td>
+                                            <ol class="mb-0 ps-3">
+                                                <li>El administrador selecciona la opción <em>Registrar compra</em>.</li>
+                                                <li>Selecciona el proveedor y la fecha de la compra.</li>
+                                                <li>Indica si la compra tiene factura; si la tiene, ingresa el número.</li>
+                                                <li>Agrega los repuestos, cantidades y costos unitarios.</li>
+                                                <li>El sistema calcula el total de la compra.</li>
+                                                <li>El sistema actualiza el stock por ubicación (incluye UC-11).</li>
+                                                <li>El administrador guarda la compra y el sistema genera el comprobante interno cuando corresponde.</li>
+                                            </ol>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujos alternativos</th>
+                                        <td>
+                                            <ul class="mb-0 ps-3">
+                                                <li><strong>La compra no tiene factura:</strong> el sistema exige un comprobante interno y observaciones.</li>
+                                                <li><strong>El proveedor no está registrado:</strong> el administrador debe registrarlo previamente.</li>
+                                                <li><strong>El costo unitario es diferente al registrado:</strong> el sistema actualiza el costo real y conserva el historial.</li>
+                                                <li><strong>Se detecta un error en el detalle:</strong> se puede editar antes de confirmar la compra.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Relaciones</th>
+                                        <td><code>&laquo;include&raquo;</code> <strong>UC-11 Actualizar stock por ubicación</strong>: toda compra confirmada actualiza el stock de la ubicación destino.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+
+                    <!-- FICHA UC-09 -->
+                    <article class="content-card uc-sheet mb-4" id="uc-09">
+                        <div class="uc-sheet-header">
+                            <span class="uc-code">UC-09</span>
+                            <h3 class="h5 fw-bold mb-0">Entregar equipo al cliente</h3>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-sm align-middle mb-0 uc-sheet-table">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Actores</th>
+                                        <td><strong>Técnico</strong> (principal), <strong>Cliente / Municipio</strong> (secundario) y <strong>Administrador</strong> (para el acta).</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Descripción</th>
+                                        <td>Entrega el equipo reparado al cliente, registra la conformidad y, si corresponde, genera el acta de conformidad.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Precondición</th>
+                                        <td>La reparación está finalizada y el equipo está en estado <strong>Reparado</strong>. El pago o convenio está regularizado.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Postcondición</th>
+                                        <td>El equipo se entrega, la orden se cierra y el acta de conformidad queda firmada y archivada.</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujo principal</th>
+                                        <td>
+                                            <ol class="mb-0 ps-3">
+                                                <li>El técnico busca la orden de servicio por el código único del equipo.</li>
+                                                <li>Verifica que la reparación esté finalizada.</li>
+                                                <li>Registra la entrega y los datos de la persona que recibe.</li>
+                                                <li>El cliente revisa el equipo y firma la conformidad.</li>
+                                                <li>El sistema genera el acta de conformidad (extensión UC-07) si el cliente la solicita.</li>
+                                                <li>El sistema cambia el estado del equipo a <strong>Entregado</strong> y cierra la orden.</li>
+                                            </ol>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Flujos alternativos</th>
+                                        <td>
+                                            <ul class="mb-0 ps-3">
+                                                <li><strong>El cliente no está conforme:</strong> se registra la observación y el equipo vuelve al estado <strong>En revisión</strong>.</li>
+                                                <li><strong>El cliente no puede firmar:</strong> se registra la entrega a un representante con documento de respaldo.</li>
+                                                <li><strong>No se solicita acta:</strong> se cierra la orden con el comprobante de entrega.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Relaciones</th>
+                                        <td><code>&laquo;extend&raquo;</code> <strong>UC-07 Generar acta de conformidad</strong>: la generación del acta es una extensión opcional de la entrega, cuando el cliente la solicita.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+
+                    <h2 class="h4 fw-bold mt-5 mb-3" style="color: #0d2159;">Relaciones entre casos de uso</h2>
                     <div class="row g-3">
                         <div class="col-md-6">
                             <div class="card h-100 border-0 shadow-sm info-card p-4">
-                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-repeat text-primary me-2"></i>Inclusión «include»</h3>
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-repeat text-primary me-2"></i>Inclusión <code>&laquo;include&raquo;</code></h3>
                                 <p class="text-muted small mb-0">
                                     <strong>Registrar reparación</strong> incluye <em>descontar stock del repuesto</em>
-                                    y <em>calcular rentabilidad</em>. <strong>Registrar compra</strong> incluye
-                                    <em>actualizar inventario por ubicación</em>.
+                                    y <strong>registrar compra</strong> incluye <em>actualizar stock por ubicación</em>.
+                                    La flecha punteada sale del caso de uso base hacia el caso de uso incluido,
+                                    porque el comportamiento incluido se ejecuta siempre.
                                 </p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="card h-100 border-0 shadow-sm info-card p-4">
-                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-up-right-circle text-primary me-2"></i>Extensión «extend»</h3>
+                                <h3 class="h6 fw-bold text-dark mb-2"><i class="bi bi-arrow-up-right-circle text-primary me-2"></i>Extensión <code>&laquo;extend&raquo;</code></h3>
                                 <p class="text-muted small mb-0">
                                     <strong>Generar acta de conformidad</strong> extiende a
                                     <strong>entregar equipo al cliente</strong> cuando la reparación ya
-                                    fue finalizada y el equipo está listo.
+                                    fue finalizada y el cliente solicita el documento. La flecha punteada
+                                    sale del caso de uso que extiende hacia el caso de uso base.
                                 </p>
                             </div>
                         </div>

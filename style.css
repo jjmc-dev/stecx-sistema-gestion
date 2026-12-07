@@ -208,6 +208,13 @@ h2, h3 {
     box-shadow: 0 6px 18px rgba(13, 33, 89, 0.07);
 }
 
+@media (min-width: 992px) {
+    .sidebar-card {
+        max-height: calc(100vh - 120px);
+        overflow-y: auto;
+    }
+}
+
 /* Título de cada lateral */
 .sidebar-title {
     color: #0d2159;
@@ -225,15 +232,15 @@ h2, h3 {
 .brand-list {
     display: flex;
     flex-direction: column;
-    gap: 0.6rem;
+    gap: 0.5rem;
 }
 
 .brand-item {
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 50px;
-    padding: 0.4rem 0.5rem;
+    min-height: 44px;
+    padding: 0.3rem 0.4rem;
     border: 1px solid #e3e8ef;
     border-radius: 10px;
     background-color: #f8fafc;
@@ -251,6 +258,15 @@ h2, h3 {
     color: #0d2159;
     border-color: #3ca6db;
     box-shadow: 0 5px 12px rgba(60, 166, 219, 0.22);
+}
+
+.brand-item img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 32px;
+    object-fit: contain;
 }
 
 /* Galería vertical de imágenes */
@@ -387,6 +403,46 @@ h2, h3 {
     background-color: #eaf4fb;
     border-radius: 6px;
     padding: 0.1rem 0.45rem;
+}
+
+/* Fichas formales de casos de uso */
+.uc-sheet {
+    overflow: hidden;
+}
+
+.uc-sheet-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    background: linear-gradient(135deg, #f8fbff 0%, #eaf4fb 100%);
+    border-bottom: 1px solid #e6ebf2;
+}
+
+.uc-sheet-table th[scope="row"] {
+    width: 190px;
+    min-width: 150px;
+    color: #0d2159;
+    background-color: #f8fafc;
+    font-weight: 600;
+    vertical-align: top;
+}
+
+.uc-sheet-table td {
+    color: #475569;
+    vertical-align: top;
+}
+
+.uc-sheet-table td,
+.uc-sheet-table th {
+    padding: 0.65rem 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+    .uc-sheet-table th[scope="row"] {
+        width: 110px;
+        min-width: 110px;
+    }
 }
 
 .section-link-card {

@@ -41,8 +41,8 @@ web/
 ├── modelo-relacional.html        # Modelo relacional de la base de datos
 ├── orientado-objetos.html        # Resumen de la sección orientada a objetos
 ├── diagrama-clases.html          # Diagrama de clases UML
-├── casos-uso.html                # Actores y casos de uso
-├── videos.html                   # Espacio para los videos del proyecto
+├── casos-uso.html                # Actores, diagrama y fichas de casos de uso
+├── videos.html                   # Video de presentación del proyecto
 ├── contactos.html                # Integrantes del grupo
 ├── style.css                     # Estilos personalizados
 ├── README.md
@@ -54,7 +54,11 @@ web/
     ├── modelo-comportamiento-d1.jpg
     ├── modelo-relacional-1.jpg
     ├── modelo-relacional-2.jpg
-    └── diagrama-clases.jpg
+    ├── diagrama-clases.jpg
+    ├── casos-uso-stecx.png
+    ├── galeria-componentes.jpg
+    ├── galeria-tecnico.jpg
+    └── brands/                   # Logos de marcas aliadas (SVG)
 ```
 
 ## 💻 Cómo ejecutar el sitio en local
@@ -118,24 +122,23 @@ El repositorio ya está preparado para publicarse desde la rama `main`.
 - Si cambias el nombre del repositorio, actualiza el enlace del README y el de
   `contactos.html`.
 
-## 🎬 Cómo agregar los videos
+## 🎬 Videos
 
-En `videos.html` cada tarjeta tiene un bloque comentado con el ejemplo de
-`<iframe>` de YouTube. Solo hay que:
-
-1. Reemplazar el ícono de reproducción por el `<iframe>`.
-2. Colocar el código del video en `https://www.youtube.com/embed/CODIGO_DEL_VIDEO`.
-3. Cambiar la etiqueta `Próximamente` por `Disponible`.
+La página `videos.html` ya incluye el video de presentación del proyecto
+incrustado desde YouTube. Para cambiarlo, reemplaza el código del video en la
+URL `https://www.youtube.com/embed/CODIGO_DEL_VIDEO` y actualiza el título y la
+descripción de la tarjeta.
 
 ## ✅ Estado del proyecto
 
-- [x] Página de inicio con laterales de marcas y galería.
+- [x] Página de inicio con laterales de marcas (logos) y galería de fotos.
 - [x] Marco teórico con árbol de problemas y diagrama de Gantt en CSS.
 - [x] Análisis estructurado: modelo ambiental, DFD y modelo relacional.
 - [x] Sección orientada a objetos: diagrama de clases y casos de uso.
+- [x] Fichas de casos de uso con precondiciones, postcondiciones, flujo principal y alternativas.
 - [x] Página de contactos.
 - [x] Navegación unificada y diseño responsive.
-- [ ] Videos del proyecto (pendientes de subir).
+- [x] Video de presentación del proyecto.
 - [ ] Publicación final en GitHub Pages.
 
 ## 👥 Integrantes del grupo
@@ -148,3 +151,6 @@ En `videos.html` cada tarjeta tiene un bloque comentado con el ejemplo de
 ---
 
 *Proyecto semestral de Análisis y Diseño de Sistemas I — UMSA, 2026.*
+
+> Las marcas y los logos de terceros son propiedad de sus respectivos dueños y se
+> utilizan únicamente con fines académicos.
